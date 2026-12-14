@@ -1,0 +1,10 @@
+
+@baseUrl = http://localhost:3000
+
+### Get the latest candle for AMD
+GET {{baseUrl}}/mfp-data/1min/TSLA
+
+### Get the latest candle for AMD
+GET {{baseUrl}}/mfp-data/1min/TSM
+
+curl http://localhost:3100/mfp-data/length/5min/QQQ
